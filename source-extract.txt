@@ -1,0 +1,70 @@
+Q1-1 | Các chức năng cơ bản của quản trị nguồn nhân lực là gì?
+Q1-2 | Nhóm chức năng nào chú trọng nâng cao năng lực của nhân viên, đảm bảo cho nhân viên trong doanh nghiệp có các kỹ năng, trình độ nghề nghiệp cần thiết?
+Q1-3 | Quản trị nguồn nhân lực là:
+Q1-4 | Đối tượng của quản trị nhân lực là:
+Q1-5 | Trong thời đại nguồn nhân lực 4.0, xuất hiện các CƠ HỘI nào?
+Q1-6 | Quản trị nguồn nhân lực nghiên cứu các vấn đề về quản trị con người trong các tổ chức ở tầm vi mô có mục tiêu cơ bản:
+Q1-7 | Trong Quản trị nguồn nhân lực, nhóm chức năng thu hút nhân lực bao gồm những hoạt động nào?
+Q1-8 | Trong Quản trị nguồn nhân lực, nhóm chức năng đào tạo và phát triển nguồn nhân lực thường thực hiện những hoạt động nào?
+Q1-9 | Đánh giá năng lực thực hiện công việc của nhân viên là hoạt động thuộc chức năng nào của quản trị nguồn nhân lực?
+Q1-10 | Trong Quản trị nguồn nhân lực, nhóm chức năng duy trì nguồn nhân lực bao gồm hai chức năng nhỏ hơn là gì?
+Q2-1 | Hoạch định nguồn nhân lực là quá trình dự báo nhu cầu nhân lực và đưa ra các chiến lược để đảm bảo doanh nghiệp luôn có đúng người, đúng việc, đúng thời điểm
+Q2-2 | Mục đích của kiểm tra, đánh giá quy trình hoạch định nguồn nhân lực là :
+Q2-3 | Mục tiêu quan trọng của hoạch định nguồn nhân lực là:
+Q2-4 | Khi doanh nghiệp đang trong tình trạng cung nhân lực lớn hơn cầu nhân lực, biện pháp nào sau đây nên được áp dụng để giải quyết tình trạng trên?
+Q2-5 | Doanh nghiệp cần làm gì để duy trì cân bằng cung cầu nhân lực?
+Q2-6 | Khi doanh nghiệp đang trong tình trạng cầu nhân lực lớn hơn cung nhân lực, biện pháp nào sau đây nên được áp dụng để giải quyết tình trạng trên?
+Q2-7 | Khi doanh nghiệp thiếu nhân sự, giải pháp nào sau đây thuộc nhóm giải pháp dài hạn?
+Q2-8 | Một doanh nghiệp dự báo năm tới khối lượng công việc tăng 30% và năng suất lao động không thay đổi. Điều này có khả năng dẫn đến:
+Q2-9 | Khi năng suất lao động tăng lên, một số lượng lao động ít hơn sẽ sản xuất được số lượng sản phẩm, hoàn thành khối lượng công việc như cũ do áp dụng công nghệ mới, kỹ thuật tiên tiến thì cầu nhân lực sẽ:
+Q2-10 | Cung nhân lực bao gồm:
+Q3-1 | Ý nghĩa của phân tích công việc là gì?
+Q3-2 | Phân tích công việc được tiến hành khi nào:
+Q3-3 | Trong quy trình phân tích công việc, người thực hiện phân tích công việc nên kiểm tra, xác minh tính chính xác của thông tin với:
+Q3-4 | Tiêu chuẩn công việc là một hệ thống các chỉ tiêu phản ánh các yêu cầu về … … của sự hoàn thành các nhiệm vụ được quy định trong bản mô tả công việc.
+Q3-5 | Bản nào sau đây là văn bản giải thích về những nhiệm vụ, trách nhiệm, điều kiện làm việc và những vấn đề có liên quan đến một công việc cụ thể.
+Q3-6 | Nội dung nào sau đây thuộc bảng mô tả công việc?
+Q3-7 | Nội dung nào sau đây không thuộc bản tiêu chuẩn công việc?
+Q3-8 | Nội dung nào sau đây thuộc bản tiêu chuẩn công việc?
+Q3-9 | Nội dung nào sau đây không thuộc bản mô tả công việc?
+Q3-10 | Sản phẩm của phân tích công việc là gì?
+Q5-1 | Phương pháp nào sau đây không phải là phương pháp thu hút đối với nguồn tuyển mộ bên ngoài?
+Q5-2 | Đâu không phải là nhược điểm của nguồn tuyển mộ từ bên trong tổ chức?
+Q5-3 | Khi các tổ chức gặp các khó khăn về tài chính cho việc tuyển mộ, các biện pháp nào dưới đây có thể thay thế tuyển mộ?
+Q5-4 | Câu hỏi phỏng vấn tuyển dụng có thể phân thành mấy loại?
+Q5-5 | Đâu là ưu điểm của nguồn tuyển mộ từ bên ngoài tổ chức?
+Q5-6 | Chương trình định hướng nhân viên mới bao gồm?
+Q5-7 | Quá trình tuyển chọn nguồn nhân lực phải đáp ứng được các yêu cầu nào dưới đây ?
+Q5-8 | Tuyển mộ là quá trình ... những người có đủ năng lực, tình nguyện ứng tuyển vào các vị trí còn trống tại doanh nghiệp
+Q5-9 | Tuyển chọn là quá trình ... ứng viên nhằm chọn đúng người có khả năng thành công cao nhất cho vị trí cần tuyển
+Q5-10 | Hiệu quả của hoạt động tuyển dụng không được đo lường thông qua?
+Q7-1 | Phát biểu nào sau đây đúng nhất với hoạt động phát triển nguồn nhân lực?
+Q7-2 | Đào tạo là quá trình cung cấp cho nhân viên những kỹ năng và kiến thức cần thiết để thực hiện công việc một cách hiệu quả và đáp ứng được yêu cầu công việc hiện tại
+Q7-3 | Vai trò của đào tạo và phát triển đối với người lao động là gì?
+Q7-4 | Vai trò của đào tạo và phát triển đối với doanh nghiệp là gì?
+Q7-5 | Phương pháp đào tạo nào mà trong đó người học được tách khỏi sự thực hiện các công việc thực tế?
+Q7-6 | Khi phân tích nhu cầu đào tạo, phân tích các tiêu thức tổ chức như năng suất, chất lượng thực hiện công việc, chi phí lao động,… để hiểu được sự thích hợp của đào tạo với bối cảnh doanh nghiệp. Đây thuộc về phân tích đối tượng nào?
+Q7-7 | Khi phân tích nhu cầu đào tạo, phân tích công việc (nhiệm vụ) là phân tích, xác định điều gì?
+Q7-8 | Phân tích đối tượng nào được sử dụng để xác định ai là người cần thiết được đào tạo và những kỹ năng, kiến thức, quan điểm nào cần thiết được lĩnh hội hay chú trọng trong quá trình đào tạo, phát triển?
+Q7-9 | Phương pháp đào tạo trong công việc bao gồm?
+Q7-10 | Quy trình đào tạo bao gồm các bước theo thứ tự nào sau đây?
+Q9-1 | Đánh giá hiệu suất công việc của nhân viên sẽ có tác động đến đối tượng nào?
+Q9-2 | Lợi ích trong đánh giá hiệu suất công việc?
+Q9-3 | Những khó khăn thường gặp trong đánh giá nhân viên là gì?
+Q9-4 | Các hạn chế có thể gặp ở hệ thống đánh giá:
+Q9-5 | Lỗi xu hướng trung bình trong đánh giá thành tích là gì?
+Q9-6 | Mục đích của công tác đánh giá thành tích nhân viên là gì?
+Q9-7 | "Doanh nghiệp có thể sử dụng các phương pháp đánh giá thành tích khác nhau đối với các bộ phận, đơn vị khác nhau hoặc đối với các đối tượng nhân viên khác nhau". Phát biểu này đúng hay sai?
+Q9-8 | Trước khi thực hiện đánh giá thành tích nhân viên, người đánh giá cần thảo luận với nhân viên về nội dung, phạm vi đánh giá nào?
+Q9-9 | Trong phương pháp đánh giá thành tích nhân viên, thang đo dựa trên hành vi được đánh giá như thế nào so với các thang đo khác?
+Q9-10 | Phương pháp trao đổi có thể áp dụng trong đánh giá hiệu suất là:
+Q11-1 | Mức lương tối thiểu vùng theo tháng ở vùng II hiện tại là bao nhiêu?
+Q11-2 | Khái niệm mức lương tối thiểu vùng
+Q11-3 | Đâu là ý nghĩa của tiền lương đối với người lao động?
+Q11-4 | Đâu là các phúc lợi bắt buộc ở Việt Nam mà người sử dụng lao động phải cung cấp cho người lao động?
+Q11-5 | Tiền lương thực tế phụ thuộc vào hai yếu tố cơ bản nào?
+Q11-6 | Cơ cấu thu nhập gồm các thành phần nào?
+Q11-7 | Trả công phi vật chất bao gồm?
+Q11-8 | Mô hình lương 3P bao gồm?
+Q11-9 | Đâu là các yếu tố thuộc về cá nhân ảnh hưởng đến trả công lao động?
+Q11-10 | Đối với các bộ phận Sales, xu hướng trả lương 3P theo yếu tố P nào là cao nhất?

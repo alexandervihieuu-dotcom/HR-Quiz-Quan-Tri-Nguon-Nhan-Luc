@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0a18">
+  <meta name="description" content="Quiz quản trị nguồn nhân lực - luyện tập, thi thử và theo dõi tiến độ.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <title>HR Quiz • Quản trị nguồn nhân lực</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-view="home" aria-label="Trang chủ">
+        <span class="brand-mark">Q</span>
+        <span><strong>HR Quiz</strong><small>Quản trị nguồn nhân lực</small></span>
+      </button>
+      <div class="top-actions">
+        <div class="mini-stat"><span>⚡</span><b id="topXP">0</b><small>XP</small></div>
+        <button class="icon-btn" id="openSettings" title="Cài đặt">⚙</button>
+      </div>
+    </header>
+
+    <main id="app" class="main"></main>
+
+    <nav class="bottom-nav" aria-label="Điều hướng chính">
+      <button data-view="home" class="nav-item active"><span>⌂</span><small>Trang chủ</small></button>
+      <button data-view="bank" class="nav-item"><span>▤</span><small>Ngân hàng</small></button>
+      <button data-view="stats" class="nav-item"><span>◔</span><small>Thống kê</small></button>
+      <button data-view="settings" class="nav-item"><span>⚙</span><small>Cài đặt</small></button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
